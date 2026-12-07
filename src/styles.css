@@ -1,0 +1,186 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@utility font-hand {
+  font-family: var(--font-hand);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sand: var(--sand);
+  --color-sand-deep: var(--sand-deep);
+  --color-sand-warm: var(--sand-warm);
+  --color-header-line: var(--header-line);
+  --color-note: var(--note);
+  --color-star: var(--star);
+  --color-star-ink: var(--star-ink);
+  --color-ink: var(--ink);
+  --color-sun: var(--sun);
+  --color-sun-soft: var(--sun-soft);
+  --color-sun-deep: var(--sun-deep);
+  --color-coral: var(--coral);
+  --color-coral-soft: var(--coral-soft);
+  --color-coral-deep: var(--coral-deep);
+  --color-mint: var(--mint);
+  --color-mint-soft: var(--mint-soft);
+  --color-mint-deep: var(--mint-deep);
+  --color-aqua: var(--aqua);
+  --color-aqua-soft: var(--aqua-soft);
+  --color-aqua-deep: var(--aqua-deep);
+  --color-sea: var(--sea);
+  --color-sea-soft: var(--sea-soft);
+  --color-sea-deep: var(--sea-deep);
+  --color-tang: var(--tang);
+  --color-tang-soft: var(--tang-soft);
+  --color-tang-deep: var(--tang-deep);
+  --color-svc-violet: var(--svc-violet);
+  --color-svc-orange: var(--svc-orange);
+  --color-svc-teal: var(--svc-teal);
+  --color-svc-pink: var(--svc-pink);
+  --color-svc-indigo: var(--svc-indigo);
+  --color-rule: var(--rule);
+  --font-hand: "Kalam", cursive;
+  --font-display: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.99 0.006 240);
+  --foreground: #234c79;
+  --card: oklch(1 0 0);
+  --card-foreground: #234c79;
+  --popover: oklch(1 0 0);
+  --popover-foreground: #234c79;
+  --primary: #0ba7f2;
+  --primary-foreground: oklch(0.99 0.005 240);
+  --secondary: oklch(0.94 0.02 90);
+  --secondary-foreground: #123f7c;
+  --muted: oklch(0.95 0.015 90);
+  --muted-foreground: #234c79;
+  --accent: oklch(0.86 0.14 88);
+  --accent-foreground: #123f7c;
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.9 0.02 90);
+  --input: oklch(0.9 0.02 90);
+  --ring: oklch(0.68 0.155 238);
+  --sand: oklch(0.975 0.012 235);
+  --sand-deep: oklch(0.94 0.022 235);
+  --sand-warm: #f9f5e4;
+  --header-line: #b5d8f5;
+  --note: #6b7684;
+  --star: oklch(0.86 0.17 87);
+  --star-ink: oklch(0.75 0.16 82);
+  --ink: #123f7c;
+  --sun: #ffc93d;
+  --sun-soft: #fff5d9;
+  --sun-deep: #d9930a;
+  --coral: #ff7d5c;
+  --coral-soft: #ffeae4;
+  --coral-deep: #e2562f;
+  --mint: #34c48f;
+  --mint-soft: #e2f8ef;
+  --mint-deep: #12916a;
+  --aqua: #22b8cf;
+  --aqua-soft: #ddf6fa;
+  --aqua-deep: #0b8ea3;
+  --sea: #168df0;
+  --sea-soft: #e4f2ff;
+  --sea-deep: #0d6fc6;
+  --tang: #ff9f2e;
+  --tang-soft: #fff1de;
+  --tang-deep: #dd7c08;
+  --svc-violet: #6f42c1;
+  --svc-orange: #f77f00;
+  --svc-teal: #029da7;
+  --svc-pink: #d63384;
+  --svc-indigo: #5e50a1;
+  --rule: #e6e6e6;
+  --instant-shadow: 0 6px 14px rgb(35 76 121 / 13%), 0 1px 3px rgb(35 76 121 / 10%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+}
+
+.invitation-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 24px;
+}
+.invitation-objects { height: 280px; }
+.invitation-flight { position: absolute; width: 96px; height: 160px; top: 12%; left: 0; }
+.invitation-flight-path { display: block; width: 100%; height: 100%; }
+.invitation-plane { position: absolute; width: 30px; height: 30px; top: 0; left: 62px; transform: rotate(-12deg); }
+.instant-photos { position: relative; width: 100%; max-width: 270px; height: 225px; margin-inline: auto; }
+.instant-photo {
+  position: absolute;
+  width: 45%;
+  margin: 0;
+  padding: 6px 6px 21px;
+  background: var(--card);
+  box-shadow: var(--instant-shadow);
+}
+.instant-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.instant-photo-first { left: 1%; top: 20px; transform: rotate(-10deg); z-index: 3; }
+.instant-photo-second { left: 35%; top: 8px; transform: rotate(5deg); z-index: 1; }
+.instant-photo-third { right: 0; top: 80px; transform: rotate(12deg); z-index: 4; }
+.instant-tape { position: absolute; left: 34%; top: -8px; width: 38%; height: 16px; background: var(--coral-soft); opacity: 0.88; transform: rotate(-4deg); }
+.instant-photo-second .instant-tape { background: var(--mint-soft); }
+.instant-photo-third .instant-tape { background: var(--sun-soft); }
+.instant-heart { position: absolute; right: 0; top: 10px; width: 32px; height: 32px; transform: rotate(15deg); }
+@media (max-width: 900px) {
+  .invitation-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 28px; }
+  .invitation-copy { grid-column: 1 / -1; grid-row: 1; }
+  .invitation-objects { height: 260px; }
+  .instant-photos { max-width: 270px; height: 225px; }
+}
+@media (max-width: 520px) {
+  .invitation-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .invitation-objects { width: 200px; height: 200px; margin-inline: auto; }
+  .instant-photos { max-width: 250px; height: 215px; }
+}
